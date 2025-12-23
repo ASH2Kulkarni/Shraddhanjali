@@ -1,0 +1,203 @@
+
+ body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom right, #e8dff5, #fce1e4, #d6f0fa);
+  color: #333;
+}
+
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.main-heading {
+  font-size: 2.5rem;
+  color: #110909;
+  margin: 0;
+  text-align: center;
+  flex-grow: 1;
+}
+.memorial-form input,
+.memorial-form textarea {
+  width: 100%;
+  padding: 0.2rem;
+  margin-bottom: 1rem;
+  border: 1px solid #d6b4e7;
+  border-right: 13px solid #8e44ad; /* thicker right border */
+  border-radius: 8px;
+  font-family: 'Georgia', serif;
+  font-size: 1rem;
+  background-color: #fdfdfd;
+  box-shadow: inset 0 2px 4px rgba(173, 216, 230, 0.2);
+}
+/* Hide the default file input */
+
+
+/* Style a custom label as the upload button */
+.custom-file-upload {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #8e44ad, #6f2f8f);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(111,47,143,0.18);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.custom-file-upload:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(111,47,143,0.22);
+  background: linear-gradient(180deg, #9a57c6, #7f35a9);
+}
+/* Ensure headings are centered */
+.main-heading {
+  text-align: center;
+}
+
+.memorial-form h2 {
+  text-align: center;
+  color: #5a2a27;
+  margin-bottom: 1.5rem;
+}
+
+.nav-button {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 700;
+  color: #fff !important;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #8e44ad, #6f2f8f);
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 6px 18px rgba(111,47,143,0.18);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+  cursor: pointer;
+}
+
+
+.nav-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(111,47,143,0.22);
+  background: linear-gradient(180deg, #9a57c6, #7f35a9);
+}
+
+.memorial-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.memorial-card {
+  background-color: #ffffff;
+  border: 2px solid #d6b4e7;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(173, 216, 230, 0.4);
+  width: 280px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.memorial-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.memorial-card h3 {
+  margin: 0.5rem 0;
+  color: #5a2a27;
+}
+
+.memorial-card p {
+  margin: 0.3rem 0;
+}
+
+.created-date {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+/* Center the form container */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Form box styling */
+.memorial-form {
+  background-color: #ffffff;
+  border: 2px solid #d6b4e7;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(173, 216, 230, 0.4);
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  text-align: left;
+}
+
+/* Form headings */
+.memorial-form h2 {
+  text-align: center;
+  color: #5a2a27;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+.memorial-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #5a2a27;
+}
+
+/* Inputs, textarea */
+.memorial-form input,
+.memorial-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  margin-right: 150px;
+  border: 1px solid #d6b4e7;
+  border-radius: 8px;
+  font-family: 'Georgia', serif;
+  font-size: 1rem;
+  background-color: #fdfdfd;
+  box-shadow: inset 0 2px 4px rgba(173, 216, 230, 0.2);
+}
+
+/* Submit button */
+.memorial-form button {
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #fff;
+  background: linear-gradient(180deg, #8e44ad, #6f2f8f);
+  box-shadow: 0 6px 18px rgba(111,47,143,0.18);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+
+}
+
+.memorial-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(111,47,143,0.22);
+  background: linear-gradient(180deg, #9a57c6, #7f35a9);
+}

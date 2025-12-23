@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shraddhanjali</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a href="{{ url_for('index') }}" class="nav-button nav-left">Home</a>
+    <h1 class="main-heading">Shraddhanjali</h1>
+    <a href="{{ url_for('create_memorial') }}" class="nav-button nav-right">Create Memorial</a>
+  </header>
+  <hr>
+
+  {% block content %}{% endblock %}
+
+</body>
+</html>

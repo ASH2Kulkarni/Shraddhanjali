@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+
+
+
+
+<div class="form-container">
+  <form class="memorial-form" method="POST" enctype="multipart/form-data">
+    <h2>Create Memorial</h2>
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="birth_date">Birth Date</label>
+    <input type="date" id="birth_date" name="birth_date" required>
+
+    <label for="death_date">Death Date</label>
+    <input type="date" id="death_date" name="death_date" required>
+
+    <label for="tribute">Tribute</label>
+    <textarea id="tribute" name="tribute" rows="4" required></textarea>
+
+    <label for="image">Upload Image</label>
+    <input type="file" id="image" name="image">
+
+    <button type="submit">Save Memorial</button>
+  </form>
+</div>
+{% endblock %}

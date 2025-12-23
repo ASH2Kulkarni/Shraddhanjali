@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  
+  <div class="memorial-grid">
+    {% for memorial in memorials %}
+      <div class="memorial-card">
+        <center><h3>{{ memorial.name }}</h3></center>
+        <p><strong>Born:</strong> {{ memorial.birth_date }} | <strong>Died:</strong> {{ memorial.death_date }}</p>
+        <p>{{ memorial.tribute }}</p>
+
+        {% if memorial.image_filename %}
+          <img src="{{ url_for('static', filename='uploads/' ~ memorial.image_filename) }}" alt="Photo of {{ memorial.name }}">
+        {% endif %}
+
+        <!-- {% if memorial.created_at %}
+          <p class="created-date">Created on {{ memorial.created_at.strftime('%d %b %Y') }}</p>
+        {% endif %} -->
+      </div>
+    {% else %}
+      <p>No memorials yet. Be the first to create one.</p>
+    {% endfor %}
+  </div>
+{% endblock %}
